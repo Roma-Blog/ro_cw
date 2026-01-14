@@ -1,0 +1,32 @@
+/*!********************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/faq/editor.scss ***!
+  \********************************************************************************************************************************************************************************************************************************************/
+.faq-container {
+  padding: 16px 16px;
+  border: 1px dashed #ddd;
+  border-radius: 4px;
+  background: #f9f9f9;
+  position: relative;
+}
+.faq-container .block-editor-block-list__layout {
+  position: static;
+}
+.faq-container .block-list-appender {
+  bottom: 16px;
+  list-style: none;
+  padding: 0;
+  position: absolute;
+  left: 16px;
+  z-index: 2;
+}
+.faq-container .block-list-appender .faq-appender {
+  text-align: center;
+  padding: 20px;
+  border: 2px dashed #ccc;
+  border-radius: 4px;
+  margin-top: 10px;
+}
+.faq-container .faq-item-content {
+  padding-bottom: 16px;
+  border-bottom: 2px dashed #ddd;
+}

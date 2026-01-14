@@ -1,0 +1,52 @@
+/*!********************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/stages-work-item/style.scss ***!
+  \********************************************************************************************************************************************************************************************************************************************************/
+.stage-work__item {
+  counter-increment: item;
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 32px;
+  padding: 16px;
+  border: 2px solid var(--main-accent-color-2);
+  align-items: center;
+  margin-bottom: 16px;
+  border-radius: 0 50px 50px 0;
+}
+.stage-work__item-number {
+  background-color: var(--main-accent-color-2);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 24px;
+}
+.stage-work__item-number::before {
+  content: counter(item);
+  color: var(--main-accent-color);
+}
+.stage-work__item-title {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: left;
+  width: auto;
+  padding: 0;
+}
+.stage-work__item-description {
+  margin: 0;
+}
+@media (max-width: 640px) {
+  .stage-work__item {
+    gap: 16px;
+  }
+}
+@media (max-width: 480px) {
+  .stage-work__item {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*# sourceMappingURL=style-index.css.map*/

@@ -1,0 +1,115 @@
+/*!************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/gallery/editor.scss ***!
+  \************************************************************************************************************************************************************************************************************************************************/
+.gallery-block {
+  margin: 20px 0;
+}
+.gallery-block .gallery-edit-container {
+  margin-bottom: 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+.gallery-block .gallery-edit-item {
+  position: relative;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #f9f9f9;
+  transition: all 0.3s ease;
+}
+.gallery-block .gallery-edit-item:hover {
+  border-color: #007cba;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.gallery-block .gallery-edit-item .gallery-item-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  font-size: 12px;
+}
+.gallery-block .gallery-edit-item .gallery-item-toolbar .gallery-item-number {
+  font-weight: bold;
+  background: #007cba;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.gallery-block .gallery-edit-item .gallery-item-toolbar .gallery-item-actions {
+  display: flex;
+  gap: 4px;
+}
+.gallery-block .gallery-edit-item .gallery-item-toolbar .gallery-item-actions button {
+  color: white;
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  padding: 4px;
+  min-width: 28px;
+  height: 24px;
+}
+.gallery-block .gallery-edit-item .gallery-item-toolbar .gallery-item-actions button:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+.gallery-block .gallery-edit-item .gallery-item-toolbar .gallery-item-actions button.gallery-remove-btn {
+  background: rgba(220, 53, 69, 0.8);
+}
+.gallery-block .gallery-edit-item .gallery-item-toolbar .gallery-item-actions button.gallery-remove-btn:hover {
+  background: rgb(220, 53, 69);
+}
+.gallery-block .gallery-edit-item .gallery-image-wrapper {
+  position: relative;
+  padding-top: 75%;
+  background: #f5f5f5;
+}
+.gallery-block .gallery-edit-item .gallery-image-wrapper img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.gallery-block .gallery-edit-item .gallery-caption-input {
+  width: 100%;
+  border: none;
+  border-top: 1px solid #e0e0e0;
+  padding: 8px;
+  font-size: 12px;
+  resize: vertical;
+  min-height: 40px;
+}
+.gallery-block .gallery-edit-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px dashed #ddd;
+}
+.gallery-block .gallery-edit-info {
+  text-align: center;
+  font-size: 12px;
+  color: #666;
+  margin-top: 10px;
+  background: #f5f5f5;
+  padding: 8px;
+  border-radius: 4px;
+}
+.gallery-block .gallery-edit-info strong {
+  color: #007cba;
+}
+.components-placeholder {
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+}

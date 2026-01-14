@@ -1,0 +1,51 @@
+.stage-work{
+    &__item{
+        counter-increment: item;
+        display: grid;
+        grid-template-columns: 48px 1fr;
+        gap: 32px;
+        padding: 16px;
+        border: 2px solid var(--main-accent-color-2);
+        align-items: center;
+        margin-bottom: 16px;
+        border-radius: 0 50px 50px 0;
+    }
+    &__item-number{
+        background-color: var(--main-accent-color-2);
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        font-size: 24px;
+    }
+    &__item-number::before{
+        content: counter(item);
+        color: var(--main-accent-color);
+    }
+    &__item-title{
+        margin: 0 0 8px;
+        font-size: 20px;
+        font-weight: 600;
+        text-align: left;
+        width: auto;
+        padding: 0;
+    }
+    &__item-description{
+        margin: 0;
+    }
+}
+
+@media (max-width: 640px){
+    .stage-work__item{
+        gap: 16px;
+    }
+}
+
+@media (max-width: 480px){
+    .stage-work__item{
+        grid-template-columns: 1fr;
+    }
+}

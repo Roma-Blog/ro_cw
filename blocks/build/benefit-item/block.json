@@ -1,0 +1,46 @@
+{
+  "apiVersion": 3,
+  "name": "my-theme/benefit-item",
+  "title": "Элемент преимущества",
+  "category": "design",
+  "icon": "star-half",
+  "description": "Одно преимущество с иконкой и текстом",
+  "parent": [
+    "my-theme/benefits"
+  ],
+  "keywords": [
+    "преимущество",
+    "фича",
+    "иконка"
+  ],
+  "version": "1.0.0",
+  "supports": {
+    "html": false,
+    "inserter": true,
+    "reusable": false,
+    "lock": false
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": ""
+    },
+    "description": {
+      "type": "string",
+      "default": ""
+    },
+    "media": {
+      "type": "object",
+      "default": {
+        "id": 0,
+        "url": "",
+        "alt": "",
+        "caption": "",
+        "sizes": {}
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./editor.css",
+  "style": "file:./style-index.css"
+}

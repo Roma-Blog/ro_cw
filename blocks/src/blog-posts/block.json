@@ -1,0 +1,33 @@
+{
+  "apiVersion": 3,
+  "name": "my-theme/blog-posts",
+  "title": "Статьи из блога",
+  "category": "widgets",
+  "icon": "star-filled",
+  "description": "Статьи из раздела блог",
+  "keywords": ["блог", "посты"],
+  "version": "1.0.0",
+  "supports": {
+    "html": false,
+    "align": ["wide", "full"],
+    "color": {
+      "background": true,
+      "text": false
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Статьи из блога"
+    },
+    "category": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js"
+}

@@ -1,0 +1,31 @@
+.faq-container {
+    padding: 16px 16px;
+    border: 1px dashed #ddd;
+    border-radius: 4px;
+    background: #f9f9f9;
+    position: relative;
+
+    .block-editor-block-list__layout{position: static;}
+
+    .block-list-appender{
+        bottom: 16px;
+        list-style: none;
+        padding: 0;
+        position: absolute;
+        right: 16px;
+        z-index: 2;
+
+        .faq-appender {
+            text-align: center;
+            padding: 20px;
+            border: 2px dashed #ccc;
+            border-radius: 4px;
+            margin-top: 10px;
+        }
+    }
+
+    .faq-item-content{
+        padding-bottom: 16px;
+        border-bottom: 2px dashed #ddd;
+    }
+}

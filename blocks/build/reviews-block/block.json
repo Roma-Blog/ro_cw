@@ -1,0 +1,54 @@
+{
+  "apiVersion": 3,
+  "name": "my-theme/reviews-block",
+  "title": "Блок отзывов",
+  "category": "widgets",
+  "icon": "star-filled",
+  "description": "Вывод отзывов по категориям",
+  "keywords": [
+    "отзывы",
+    "reviews",
+    "клиенты"
+  ],
+  "version": "1.0.0",
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "color": {
+      "background": true,
+      "text": false
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Отзывы наших клиентов"
+    },
+    "className": {
+      "type": "string",
+      "default": ""
+    },
+    "category": {
+      "type": "string",
+      "default": ""
+    },
+    "postsPerPage": {
+      "type": "number",
+      "default": 6
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": [
+    "itc-slider-style",
+    "file:./style-index.css"
+  ],
+  "render": "file:./render.php",
+  "viewScript": [
+    "itc-slider-script",
+    "file:./view.js"
+  ]
+}

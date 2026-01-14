@@ -1,0 +1,37 @@
+.stages-work{
+    
+    &__grid{
+        display: grid;
+        grid-template-columns: 2fr 4fr;
+        gap: 32px;
+    }
+    &__container{
+        position: relative;
+    }
+
+    &__list{
+        list-style: none;
+        padding: 0;
+    }
+    &__img-cont{
+        display: flex;
+        align-items: center;
+        img{
+        width: 100%;
+        }
+    }
+}
+
+@media (max-width: 800px){
+    .stages-work{
+        &__grid{
+            grid-template-columns: 1fr;
+            gap: 16px;
+        }
+        &__img-cont{
+            max-width: 320px;
+            margin: 0 auto;
+        }
+    }
+}
+

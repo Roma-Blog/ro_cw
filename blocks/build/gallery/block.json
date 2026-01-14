@@ -1,0 +1,54 @@
+{
+  "apiVersion": 3,
+  "name": "my-theme/gallery",
+  "title": "Галерея плиток",
+  "category": "media",
+  "icon": "format-gallery",
+  "description": "Адаптивная галерея изображений в виде плиток",
+  "keywords": [
+    "галерея",
+    "изображения",
+    "плитки"
+  ],
+  "version": "1.0.0",
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "color": {
+      "background": true,
+      "text": false
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true
+    }
+  },
+  "attributes": {
+    "images": {
+      "type": "array",
+      "default": []
+    },
+    "title": {
+      "type": "string",
+      "default": "Галерея"
+    },
+    "galleryType": {
+      "type": "string",
+      "default": "grid"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": [
+    "itc-slider-style",
+    "file:./style-index.css"
+  ],
+  "render": "file:./render.php",
+  "viewScript": [
+    "itc-slider-script",
+    "file:./view.js"
+  ]
+}

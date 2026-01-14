@@ -1,0 +1,1 @@
+{"version":3,"file":"benefits/style-index.css","mappings":";;;AACE;EACE;EACA;EACA;AAAJ,C","sources":["webpack://my-first-block/./src/benefits/style.scss"],"sourcesContent":[".benefits{\n  &__list{\n    display: grid;\n    gap: 16px;\n    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));\n  }\n}\n"],"names":[],"ignoreList":[],"sourceRoot":""}

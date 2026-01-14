@@ -1,0 +1,77 @@
+.reviews__list-wrapper{
+    background-color: transparent;
+}
+
+.review-item{
+    padding: 32px 128px;
+    &__top{
+        display: flex;
+        align-items: center;
+        margin-bottom: 16px;
+        gap: 24px;
+    }
+    &__name{
+        font-size: 20px;
+        font-weight: 700;
+        color: var(--main-accent-color);
+        margin: 0;
+    }
+    &__image{
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        overflow: hidden;
+        background-color: var(--main-accent-color-2);
+        img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+    &__image--empty{
+        img{
+            opacity: 0.5;
+        }
+    }
+
+    &__date{
+        margin-top: 8px;
+        font-size: 14px;
+        font-weight: 500;
+        border-top: 2px solid var(--main-accent-color-2);
+        max-width: 100px;
+        padding-top: 8px;
+    }
+}
+
+@media (max-width: 800px){
+    .review-item{
+        padding: 16px 64px;
+    }
+}
+
+@media (max-width: 640px){
+    .itc-slider-btn-prev{
+        transform: translateX(-16px);
+    }
+    .itc-slider-btn-next{
+        transform: translateX(16px);
+    }
+    .review-item{
+        padding: 16px 32px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .review-item{
+        padding: 16px 24px;
+        &__top{
+            flex-direction: column;
+            gap: 16px;
+        }
+        &__name{
+            font-size: 16px;
+        }
+    }
+}

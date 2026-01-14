@@ -1,0 +1,131 @@
+.gallery-block {
+  margin: 20px 0;
+  
+  .gallery-edit-container {
+    margin-bottom: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+  }
+  
+  .gallery-edit-item {
+    position: relative;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    overflow: hidden;
+    background: #f9f9f9;
+    transition: all 0.3s ease;
+    
+    &:hover {
+      border-color: #007cba;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+    
+    .gallery-item-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px;
+      background: rgba(0, 0, 0, 0.7);
+      color: white;
+      font-size: 12px;
+      
+      .gallery-item-number {
+        font-weight: bold;
+        background: #007cba;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      
+      .gallery-item-actions {
+        display: flex;
+        gap: 4px;
+        
+        button {
+          color: white;
+          background: rgba(255, 255, 255, 0.2);
+          border: none;
+          padding: 4px;
+          min-width: 28px;
+          height: 24px;
+          
+          &:hover {
+            background: rgba(255, 255, 255, 0.3);
+          }
+          
+          &.gallery-remove-btn {
+            background: rgba(220, 53, 69, 0.8);
+            
+            &:hover {
+              background: rgba(220, 53, 69, 1);
+            }
+          }
+        }
+      }
+    }
+    
+    .gallery-image-wrapper {
+      position: relative;
+      padding-top: 75%; // 4:3 aspect ratio
+      background: #f5f5f5;
+      
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+    
+    .gallery-caption-input {
+      width: 100%;
+      border: none;
+      border-top: 1px solid #e0e0e0;
+      padding: 8px;
+      font-size: 12px;
+      resize: vertical;
+      min-height: 40px;
+
+    }
+  }
+  
+  .gallery-edit-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px dashed #ddd;
+  }
+  
+  .gallery-edit-info {
+    text-align: center;
+    font-size: 12px;
+    color: #666;
+    margin-top: 10px;
+    background: #f5f5f5;
+    padding: 8px;
+    border-radius: 4px;
+    
+    strong {
+      color: #007cba;
+    }
+  }
+}
+
+// Стили для пустого состояния
+.components-placeholder {
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+}
+

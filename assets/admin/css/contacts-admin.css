@@ -1,0 +1,14 @@
+
+#contacts_socials_repeat{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 16px 8px;
+}
+
+#contacts_socials_repeat .cmb-group-description {
+    grid-row: 1/2;
+    grid-column: 1/-1;
+}
+#contacts_socials_repeat .cmb-row:last-child{
+    grid-column: 1/-1;
+}

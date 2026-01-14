@@ -1,0 +1,37 @@
+{
+  "apiVersion": 3,
+  "name": "my-theme/form-order",
+  "title": "Форма заказа (имя и телефон)",
+  "category": "design",
+  "icon": "star-filled",
+  "description": "Секция с формой заказа",
+  "keywords": ["форма", "заказ", "заказать"],
+  "version": "1.0.0",
+  "supports": {
+    "html": false,
+    "align": ["wide", "full"],
+    "color": {
+      "background": true,
+      "text": false
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Заказать услугу"
+    },
+    "subtitle": {
+      "type": "string",
+      "default": "Оставьте свои контактные данные и мы свяжемся с вами в ближайшее время"
+    },
+    "text-btn": {
+      "type": "string",
+      "default": "Отправить"
+    }
+  },
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": ["imask" ,"file:./view.js"]
+}

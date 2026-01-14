@@ -1,0 +1,43 @@
+/*!*****************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/benefit-item/editor.scss ***!
+  \*****************************************************************************************************************************************************************************************************************************************************/
+@charset "UTF-8";
+.benefit-item {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 20px;
+  margin: 0;
+  transition: all 0.2s ease;
+}
+.benefit-item:hover {
+  border-color: #007cba;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.benefit-item .benefit-item-content .benefit-icon-input {
+  margin-bottom: 15px;
+}
+.benefit-item .benefit-item-content .benefit-icon-input input {
+  font-size: 24px;
+  text-align: center;
+  padding: 10px;
+  width: 100%;
+}
+.benefit-item .benefit-item-content .benefit-title {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+.benefit-item .benefit-item-content .benefit-title:empty::before {
+  content: "Заголовок...";
+  color: #a0a0a0;
+}
+.benefit-item .benefit-item-content .benefit-description {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.benefit-item .benefit-item-content .benefit-description:empty::before {
+  content: "Описание преимущества...";
+  color: #a0a0a0;
+}

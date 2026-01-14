@@ -1,0 +1,36 @@
+{
+  "apiVersion": 3,
+  "name": "my-theme/faq-item",
+  "title": "Элемент FAQ",
+  "category": "design",
+  "icon": "star-half",
+  "description": "Одно FAQ с вопросом и ответом",
+  "parent": [
+    "my-theme/faq"
+  ],
+  "keywords": [
+    "faq",
+    "вопрос",
+    "ответ"
+  ],
+  "version": "1.0.0",
+  "supports": {
+    "html": false,
+    "inserter": true,
+    "reusable": false,
+    "lock": false
+  },
+  "attributes": {
+    "answer": {
+      "type": "string",
+      "default": ""
+    },
+    "question": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./editor.css",
+  "style": "file:./style-index.css"
+}

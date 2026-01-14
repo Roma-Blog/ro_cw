@@ -1,0 +1,36 @@
+{
+  "apiVersion": 3,
+  "name": "my-theme/services-list",
+  "title": "Список услуг",
+  "category": "media",
+  "icon": "star",
+  "description": "Список услуг в виде плиток, выводит выбраные услуги на странице.",
+  "keywords": ["услуги", "сервисы", "список"],
+  "version": "1.0.0",
+  "supports": {
+    "html": false,
+    "align": ["wide", "full"],
+    "color": {
+      "background": true,
+      "text": false
+    }
+  },
+  "attributes": {
+    "selectedServices": {
+      "type": "array",
+      "default": [],
+      "items": {
+        "type": "object"
+      }
+    },
+    "title": {
+      "type": "string",
+      "default": "Наши услуги"
+    }
+  },
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js"
+}

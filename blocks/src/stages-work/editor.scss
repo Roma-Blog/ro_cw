@@ -1,0 +1,16 @@
+.stages-work-content{
+    display: grid;
+    grid-template-columns: 2fr 4fr;
+    gap: 16px;
+}
+
+.block-editor-block-list__block .block-list-appender {
+  position: static;
+}
+
+.stages-work-img{
+    img{
+        width: 100%;
+        height: auto;
+    }
+}

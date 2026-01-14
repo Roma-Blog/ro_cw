@@ -1,0 +1,30 @@
+.benefit-item {
+  padding: 46px 12px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  border: solid 2px var(--main-accent-color-2);
+
+  h3{padding: 0;margin: 0 0 16px;}
+  .benefit-icon-wrapper{
+    margin-bottom: 32px;
+    padding: 16px;
+    background-color: var(--main-accent-color-2);
+    border-radius: 10px;
+  }
+
+  .benefit-item-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+}
+
+@media (max-width: 640px) {
+  .benefit-item {
+    padding: 28px 12px;
+    margin: 0 auto;
+    max-width: 320px;
+  }
+}

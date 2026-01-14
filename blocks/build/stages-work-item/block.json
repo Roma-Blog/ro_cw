@@ -1,0 +1,36 @@
+{
+  "apiVersion": 3,
+  "name": "my-theme/stage-work-item",
+  "title": "Элемент этапов работы",
+  "category": "design",
+  "icon": "star-half",
+  "description": "Один этап работы",
+  "parent": [
+    "my-theme/stages-work"
+  ],
+  "keywords": [
+    "этап",
+    "работа",
+    "процесс"
+  ],
+  "version": "1.0.0",
+  "supports": {
+    "html": false,
+    "inserter": true,
+    "reusable": false,
+    "lock": false
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": ""
+    },
+    "description": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

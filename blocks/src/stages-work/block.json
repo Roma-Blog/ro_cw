@@ -1,0 +1,37 @@
+{
+  "apiVersion": 3,
+  "name": "my-theme/stages-work",
+  "title": "Этапы работы",
+  "category": "design",
+  "icon": "star-filled",
+  "description": "Секция с этапами работы",
+  "keywords": ["этапы", "работа", "процесс"],
+  "version": "1.0.0",
+  "supports": {
+    "html": false,
+    "align": ["wide", "full"],
+    "color": {
+      "background": true,
+      "text": false
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Этапы работы"
+    },
+    "media": {
+      "type": "object",
+      "default": {
+        "id": 0,
+        "url": "",
+        "alt": "",
+        "caption": "",
+        "sizes": {}
+      }
+    }
+  },
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css"
+}

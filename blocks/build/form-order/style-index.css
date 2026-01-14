@@ -1,0 +1,42 @@
+/*!**************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/form-order/style.scss ***!
+  \**************************************************************************************************************************************************************************************************************************************************/
+.forms-order__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  align-items: center;
+}
+.forms-order__grid-right {
+  padding: 46px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  border: solid 2px var(--main-accent-color-2);
+}
+.forms-order__field {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.forms-order__field--required {
+  color: red;
+}
+.forms-order__title {
+  margin-top: 0;
+}
+@media (max-width: 720px) {
+  .forms-order__grid {
+    display: block;
+  }
+  .forms-order__grid-right {
+    max-width: 400px;
+    margin: 16px auto 0;
+  }
+  .forms-order__title {
+    margin-top: 48px;
+  }
+}
+
+/*# sourceMappingURL=style-index.css.map*/

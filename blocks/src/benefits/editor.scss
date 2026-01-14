@@ -1,0 +1,50 @@
+
+.benefits-block {
+  max-width: 840px;
+  margin: 0 auto;
+  .block-editor-block-list__layout {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(3, 1fr);
+    position: relative;
+  }
+
+  .wp-block{
+    margin: 0;
+  }
+  
+  .benefits-container{
+    padding: 20px;
+    border: 1px dashed #ddd;
+    border-radius: 4px;
+    background: #f9f9f9;
+    
+    .benefit-item {
+      background: white;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+      padding: 15px;
+      transition: all 0.2s ease;
+      
+      &:hover {
+        border-color: #007cba;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+    }
+  }
+  
+  .benefits-appender {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 20px;
+    border: 2px dashed #ccc;
+    border-radius: 4px;
+    margin-top: 10px;
+    
+    button {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+}

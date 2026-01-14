@@ -1,0 +1,40 @@
+.block-services-list{
+    .services-list{
+        &__list{
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            padding: 0;
+            gap: 16px;
+        }
+    }
+    .services-item{
+        padding: 48px 16px;
+        border-radius: 10px;
+        background-color: #ffffff;
+        border: solid 2px var(--main-accent-color-2);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        a{
+            text-decoration: none;
+        }
+        &__icon-box{
+            img{
+                width: 64px;
+                height: 64px;
+            }
+            width: 96px;
+            height: 96px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--main-accent-color-2);
+            border-radius: 50%;
+        }
+        &__title{
+            padding: 0;
+        }
+    }
+}
